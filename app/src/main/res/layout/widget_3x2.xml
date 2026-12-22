@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:baselineAligned="false"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/btn_1"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/widget_btn_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+            <ImageView android:id="@+id/img_1" android:layout_width="16dp" android:layout_height="16dp" android:contentDescription="icon"/>
+            <TextView android:id="@+id/txt_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_2"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/widget_btn_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+            <ImageView android:id="@+id/img_2" android:layout_width="16dp" android:layout_height="16dp" android:contentDescription="icon"/>
+            <TextView android:id="@+id/txt_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_3"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/widget_btn_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+            <ImageView android:id="@+id/img_3" android:layout_width="16dp" android:layout_height="16dp" android:contentDescription="icon"/>
+            <TextView android:id="@+id/txt_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:baselineAligned="false"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/btn_4"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/widget_btn_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+            <ImageView android:id="@+id/img_4" android:layout_width="16dp" android:layout_height="16dp" android:contentDescription="icon"/>
+            <TextView android:id="@+id/txt_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_5"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/widget_btn_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+            <ImageView android:id="@+id/img_5" android:layout_width="16dp" android:layout_height="16dp" android:contentDescription="icon"/>
+            <TextView android:id="@+id/txt_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btn_6"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_margin="2dp"
+            android:background="@drawable/widget_btn_bg"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="2dp">
+            <ImageView android:id="@+id/img_6" android:layout_width="16dp" android:layout_height="16dp" android:contentDescription="icon"/>
+            <TextView android:id="@+id/txt_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="11sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
