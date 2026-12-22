@@ -6,3 +6,5 @@ app/release/
 *.jks
 *.keystore
 keystore.properties
+local.properties
+.gradle/
